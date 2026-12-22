@@ -1,0 +1,232 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="AI网关请求流向图" id="ai-gateway-request-flow">
+    <mxGraphModel dx="5635" dy="3583" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JprgVsyia2GNcj_5S2LD-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#607D8B;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="288" width="260" x="-1663" y="-1120" as="geometry" />
+        </mxCell>
+        <mxCell id="title" parent="1" style="text;html=1;align=center;fontSize=20;fontStyle=1;fontColor=#0D47A1;" value="AI 模型网关 - 请求业务流向图" vertex="1">
+          <mxGeometry height="40" width="720" x="-1693" y="-1320" as="geometry" />
+        </mxCell>
+        <mxCell id="nacos-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#607D8B;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="375.5" width="300" x="-1258.5" y="-988.5" as="geometry" />
+        </mxCell>
+        <mxCell id="f-GbgH15_IO-KlXxw-hH-8" edge="1" parent="1" source="apisix-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#455A64;" target="kafka">
+          <mxGeometry relative="1" x="-0.1611" as="geometry">
+            <Array as="points">
+              <mxPoint x="-1536.7" y="-800" />
+              <mxPoint x="-693" y="-800" />
+            </Array>
+            <mxPoint x="-1353" y="-790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f-GbgH15_IO-KlXxw-hH-9" connectable="0" parent="f-GbgH15_IO-KlXxw-hH-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="响应日志" vertex="1">
+          <mxGeometry relative="1" x="-0.2907" y="-1" as="geometry">
+            <mxPoint x="-81" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="apisix-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E1;strokeColor=#F9A825;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#E65100;" value="APISIX 网关&#xa;172.16.11.152:9080&#xa;节点1" vertex="1">
+          <mxGeometry height="90" width="187.5" x="-1630.5" y="-945" as="geometry" />
+        </mxCell>
+        <mxCell id="plugin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C2185B;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#880E4F;" value="ai-gateway-plugin&#xa;网关插件&#xa;172.16.11.152:9088&#xa;节点1" vertex="1">
+          <mxGeometry height="90" width="187.5" x="-1630.5" y="-1090" as="geometry" />
+        </mxCell>
+        <mxCell id="nacos" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8EAF6;strokeColor=#3949AB;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#1A237E;" value="Nacos 注册中心&#xa;服务注册 / 发现&#xa;172.16.11.152:8848&#xa;节点1" vertex="1">
+          <mxGeometry height="90" width="180" x="-1273" y="-1150" as="geometry" />
+        </mxCell>
+        <mxCell id="log-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#1B5E20;" value="ai-gateway-log&#xa;172.16.11.152:9081&#xa;节点1" vertex="1">
+          <mxGeometry height="90" width="180" x="-1198.5" y="-945" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;strokeWidth=2;fontSize=15;fontStyle=1;fontColor=#0D47A1;" value="智能中枢" vertex="1">
+          <mxGeometry height="80" width="140" x="-2193" y="-750" as="geometry" />
+        </mxCell>
+        <mxCell id="tp6" parent="1" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#FB8C00;strokeWidth=2;fontSize=14;fontStyle=1;fontColor=#E65100;" value="政务网区" vertex="1">
+          <mxGeometry height="80" width="160" x="-2005" y="-750" as="geometry" />
+        </mxCell>
+        <mxCell id="nginx" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#FB8C00;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#E65100;" value="nginx&#xa;172.16.87.103:6115&#xa;节点1" vertex="1">
+          <mxGeometry height="80" width="130" x="-1753" y="-750" as="geometry" />
+        </mxCell>
+        <mxCell id="ext" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;strokeWidth=2;fontSize=13;fontStyle=1;fontColor=#0D47A1;" value="外部请求" vertex="1">
+          <mxGeometry height="80" width="130" x="-2193" y="-940" as="geometry" />
+        </mxCell>
+        <mxCell id="model-reg" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=6;fillColor=#FFFDE7;strokeColor=#F9A825;strokeWidth=2;fontSize=12;fontStyle=1;fontColor=#F57F17;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="各厂商模型接口&#xa;注册部门" vertex="1">
+          <mxGeometry height="470" width="460" x="-2357" y="-596" as="geometry" />
+        </mxCell>
+        <mxCell id="reg-list1" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=9;fontColor=#5D4037;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="人社局&#xa;上海市民政局&#xa;宝山区行政服务中心&#xa;金山区行政服务中心&#xa;浦东新区大数据中心&#xa;上海市体育局&#xa;普陀区城市运行管理中心&#xa;静安区行政服务中心&#xa;上海市交通委员会&#xa;上海市卫生健康委员会&#xa;上海市大数据中心&#xa;上海市国防动员办公室&#xa;上海市司法局&#xa;上海市市场监督管理局&#xa;黄浦区绿化和市容管理局&#xa;长宁区行政服务中心&#xa;上海市人力资源和社会保障局&#xa;奉贤区经济委员会&#xa;黄浦区卫生健康委员会&#xa;上海市财政局&#xa;上海市公安局&#xa;普陀区科学技术委员会&#xa;黄浦区住房保障和房屋管理局&#xa;国家税务总局上海市税务局&#xa;奉贤区水务局&#xa;上海市药品监督管理局&#xa;普陀区文化和旅游局&#xa;上海市绿化和市容管理局&#xa;上海市文化和旅游局&#xa;上海市教育委员会&#xa;上海市医疗保障局&#xa;奉贤区新闻出版和电影管理办公室&#xa;宝山区财政局&#xa;上海市农业农村委员会&#xa;黄浦区生态环境局&#xa;奉贤区文化和旅游局" vertex="1">
+          <mxGeometry height="415" width="215" x="-2347" y="-556" as="geometry" />
+        </mxCell>
+        <mxCell id="reg-list2" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=9;fontColor=#5D4037;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="上海市住房和城乡建设管理委员会&#xa;上海市规划和自然资源局&#xa;杨浦区住房保障和房屋管理局&#xa;上海市残疾人联合会&#xa;上海市应急管理局&#xa;上海市水务局（上海市海洋局）&#xa;奉贤区总工会&#xa;上海市总工会&#xa;奉贤区气象局&#xa;上海市发展和改革委员会&#xa;奉贤区人力资源和社会保障局&#xa;上海市生态环境局&#xa;奉贤区国有资产监督管理委员会&#xa;普陀区医疗保障局&#xa;普陀区人力资源和社会保障局&#xa;上海市科学技术委员会&#xa;杨浦区教育局&#xa;杨浦区卫生健康委员会&#xa;上海市房屋管理局&#xa;普陀区卫生健康委员会&#xa;普陀区行政服务中心&#xa;黄浦区行政服务中心&#xa;虹口区行政服务中心&#xa;青浦区行政服务中心&#xa;闵行区行政服务中心&#xa;杨浦区行政服务中心&#xa;松江区行政服务中心&#xa;浦东新区行政服务中心&#xa;宝山区政务服务中心&#xa;普陀区政务服务中心&#xa;上海市崇明区数据局&#xa;上海市松江区行政服务中心&#xa;黄浦区政务服务中心&#xa;奉贤区行政服务中心&#xa;浦东新区民政局&#xa;闵行区大数据中心" vertex="1">
+          <mxGeometry height="415" width="215" x="-2122" y="-556" as="geometry" />
+        </mxCell>
+        <mxCell id="f-GbgH15_IO-KlXxw-hH-3" edge="1" parent="1" source="model" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;strokeWidth=2;strokeColor=#009900;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="wanda">
+          <mxGeometry relative="1" x="-0.2492" as="geometry">
+            <mxPoint x="-1846.3333333333333" y="-1260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f-GbgH15_IO-KlXxw-hH-10" connectable="0" parent="f-GbgH15_IO-KlXxw-hH-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;fontSize=11;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=#009900;" value="响应返回" vertex="1">
+          <mxGeometry relative="1" x="-0.1677" y="-5" as="geometry">
+            <mxPoint x="-7" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="model" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFDE7;strokeColor=#F9A825;strokeWidth=2;fontSize=9;fontStyle=1;fontColor=#F57F17;" value="各厂商模型接口&#xa;调用部门&#xa;上海市卫生健康委员会&#xa;上海市大数据中心&#xa;上海市司法局&#xa;上海市体育局&#xa;普陀区&#xa;上海市科学技术委员会&#xa;上海市市场监督管理局&#xa;上海市农业农村委员会&#xa;上海市公安局&#xa;上海市人力资源和社会保障局&#xa;上海市教育委员会&#xa;上海市大数据中心内容运营部&#xa;上海市总工会&#xa;上海市民政局&#xa;上海市残疾人联合会&#xa;社区事务部&#xa;上海市国防动员办公室&#xa;杨浦区&#xa;虹口区残疾人联合会&#xa;上海市药品监督管理局&#xa;松江区行政服务中心&#xa;上海市住房和城乡建设管理委员会" vertex="1">
+          <mxGeometry height="305" width="240" x="-843" y="-1270" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#4A148C;" value="后台配置管理系统&#xa;product_back_ai_manager&#xa;运营 / 配置 / 统计&#xa;172.16.11.152:9701&#xa;节点1" vertex="1">
+          <mxGeometry height="115" width="205" x="-1211" y="-768" as="geometry" />
+        </mxCell>
+        <mxCell id="login" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2F1;strokeColor=#00695C;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#004D40;" value="运营中台登录&#xa;登录 / 鉴权&#xa;172.16.87.103:3080&#xa;节点1" vertex="1">
+          <mxGeometry height="70" width="150" x="-1503" y="-745" as="geometry" />
+        </mxCell>
+        <mxCell id="upload" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#4A148C;" value="filecenter&#xa;172.16.11.154:9700&#xa;节点1" vertex="1">
+          <mxGeometry height="90" width="240" x="-843" y="-750" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1565C0;strokeWidth=2;fontSize=12;fontColor=#0D47A1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="tp6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="apisix-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;fontColor=#1B5E20;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="log-box" value="调用">
+          <mxGeometry relative="1" x="-0.182" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-1203" y="-799" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="nacos" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#3949AB;strokeWidth=2;fontSize=11;fontColor=#1A237E;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="nacos-box" value="服务拉取">
+          <mxGeometry relative="1" x="0.005" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-1243" y="-1340" as="sourcePoint" />
+            <mxPoint x="-1153" y="-1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="nacos-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#3949AB;strokeWidth=2;fontSize=11;fontColor=#1A237E;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="nacos" value="服务注册">
+          <mxGeometry relative="1" x="-0.0909" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-1038" y="-988.5" />
+              <mxPoint x="-1038" y="-1105" />
+            </Array>
+            <mxPoint x="-963" y="-1060" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#455A64;strokeWidth=2;fontSize=11;fontColor=#263238;entryX=0.5;entryY=0;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=8;" target="infra-box" value="数据读写">
+          <mxGeometry relative="1" x="0.469" as="geometry">
+            <mxPoint x="-1273" y="-620" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="model-reg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#F9A825;strokeWidth=2;exitX=0.5;exitY=0;exitDx=0;exitDy=0;jumpStyle=arc;jumpSize=8;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry relative="1" x="-0.3429" as="geometry">
+            <mxPoint x="-2128" y="-517" as="sourcePoint" />
+            <mxPoint x="-2128" y="-670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#7B1FA2;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;jumpStyle=arc;jumpSize=8;" target="admin" value="">
+          <mxGeometry relative="1" x="-0.0004" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="tp6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1565C0;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="nginx" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext-e" edge="1" parent="1" source="ext" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1565C0;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="wanda" value="">
+          <mxGeometry relative="1" x="0.0619" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="wanda" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#F9A825;strokeWidth=2;fontSize=12;fontColor=#F57F17;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="apisix-box" value="调用">
+          <mxGeometry relative="1" x="-0.1968" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-1845" y="-895" as="sourcePoint" />
+            <mxPoint x="-1045" y="-1290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="log-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#F9A825;strokeWidth=2;fontSize=12;fontColor=#F57F17;entryX=0;entryY=0.7869;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="model" value="转发">
+          <mxGeometry relative="1" x="-0.0849" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#455A64;strokeWidth=2;fontSize=10;fontColor=#263238;" value="Kafka&#xa;apisix_req_log / apisix_response_log&#xa;172.16.11.151-153:9093&#xa;节点3" vertex="1">
+          <mxGeometry height="90" width="240" x="-843" y="-922" as="geometry" />
+        </mxCell>
+        <mxCell id="consumer" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;fontColor=#1B5E20;" value="ApisixLogConsumer&#xa;请求+响应合并 / 每 100 条批量" vertex="1">
+          <mxGeometry height="90" width="240" x="-523" y="-922" as="geometry" />
+        </mxCell>
+        <mxCell id="doris" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#7B1FA2;strokeWidth=2;fontSize=10;fontColor=#4A148C;" value="Doris&#xa;StreamLoad 批量落库&#xa;172.36.92.116:9030&#xa;节点1" vertex="1">
+          <mxGeometry height="90" width="190" x="-233" y="-922" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-box" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#607D8B;strokeWidth=2;dashed=1;" value="" vertex="1">
+          <mxGeometry height="230" width="380" x="-1298.5" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="infra-label" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=10;fontStyle=1;fontColor=#455A64;" value="基础数据服务" vertex="1">
+          <mxGeometry height="18" width="120" x="-1143" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="redis" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEBEE;strokeColor=#C62828;strokeWidth=2;fontSize=8;fontStyle=1;fontColor=#B71C1C;" value="Redis&#xa;172.16.11.151:7001&#xa;172.16.11.151:7002&#xa;172.16.11.151:7003&#xa;172.16.11.152:7004&#xa;172.16.11.152:7005&#xa;172.16.11.152:7006&#xa;节点6" vertex="1">
+          <mxGeometry height="100" width="160" x="-1278.5" y="-495" as="geometry" />
+        </mxCell>
+        <mxCell id="mysql" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#0277BD;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#01579B;" value="MySQL&#xa;ai_manager / file&#xa;172.16.11.151:60330&#xa;节点1" vertex="1">
+          <mxGeometry height="100" width="160" x="-1098.5" y="-495" as="geometry" />
+        </mxCell>
+        <mxCell id="minio" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F7FA;strokeColor=#0097A7;strokeWidth=2;fontSize=10;fontStyle=1;fontColor=#006064;" value="MinIO&#xa;文件对象存储&#xa;172.16.87.51:9000&#xa;节点1" vertex="1">
+          <mxGeometry height="80" width="160" x="-1188.5" y="-385" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="log-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#455A64;strokeWidth=2;fontSize=11;fontColor=#263238;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="kafka" value="请求/错误日志">
+          <mxGeometry relative="1" x="0.1262" y="3" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-958.5" y="-957" as="sourcePoint" />
+            <mxPoint x="-843" y="-880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="kafka" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#455A64;strokeWidth=2;fontSize=11;fontColor=#263238;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="consumer" value="消费">
+          <mxGeometry relative="1" x="-0.25" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="consumer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#7B1FA2;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="doris" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="nginx" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#7B1FA2;strokeWidth=2;fontSize=11;fontColor=#4A148C;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="login" value="登录鉴权">
+          <mxGeometry relative="1" x="-0.1667" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-1513" y="-710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="nacos-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;dashed=1;strokeColor=#7B1FA2;strokeWidth=2;fontSize=11;fontColor=#4A148C;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" target="upload" value="调用">
+          <mxGeometry relative="1" x="-0.039" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="-883" y="-706.9" />
+              <mxPoint x="-883" y="-706.9" />
+            </Array>
+            <mxPoint x="-980" y="-710.4999999999995" as="sourcePoint" />
+            <mxPoint x="-903" y="-768" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wanda" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#EF6C00;strokeWidth=2;fontSize=11;fontStyle=1;fontColor=#E65100;" value="万达中台&#xa;统一接入 / 业务编排&#xa;10.81.69.239:80" vertex="1">
+          <mxGeometry height="80" width="160" x="-2005" y="-940" as="geometry" />
+        </mxCell>
+        <mxCell id="JprgVsyia2GNcj_5S2LD-2" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=circlePlus;endFill=0;" target="client">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JprgVsyia2GNcj_5S2LD-10" edge="1" parent="1" source="apisix-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#2E7D32;strokeWidth=2;fontSize=12;fontColor=#1B5E20;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="plugin" value="调用">
+          <mxGeometry relative="1" x="-0.0909" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="-1415" y="-985" as="sourcePoint" />
+            <mxPoint x="-1215" y="-1041" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JprgVsyia2GNcj_5S2LD-11" edge="1" parent="1" source="apisix-box" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#3949AB;strokeWidth=2;fontSize=11;fontColor=#1A237E;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="nacos" value="集成注册发现">
+          <mxGeometry relative="1" x="0.5092" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="-1333" y="-922.5" />
+              <mxPoint x="-1333" y="-1105" />
+            </Array>
+            <mxPoint x="-1263" y="-1170" as="sourcePoint" />
+            <mxPoint x="-1163" y="-960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f-GbgH15_IO-KlXxw-hH-6" edge="1" parent="1" source="wanda" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#1565C0;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="ext" value="">
+          <mxGeometry relative="1" x="0.0619" as="geometry">
+            <mxPoint x="-2063" y="-950" as="sourcePoint" />
+            <mxPoint x="-2005" y="-950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
